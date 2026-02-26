@@ -6,8 +6,16 @@ Everything you need to know to use Git from the command line, explained without 
 
 ### Install Git CLI auth (no SSH keys needed)
 
+**Option A — Homebrew (macOS/Linux):**
 ```bash
 brew install gh
+```
+
+**Option B — Direct download (any platform):**
+Go to https://cli.github.com/ and download the installer for your OS.
+
+**Then log in:**
+```bash
 gh auth login
 ```
 
